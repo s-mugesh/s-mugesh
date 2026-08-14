@@ -26,6 +26,8 @@ I'm a DevOps enthusiast focused on **cloud infrastructure, containerization, CI/
 * AWS S3
 * AWS IAM
 * AWS VPC
+* AWS Cloud Securitys
+* AWS Networking Concepts
 
 ### ⚙️ DevOps & CI/CD
 
@@ -35,6 +37,7 @@ I'm a DevOps enthusiast focused on **cloud infrastructure, containerization, CI/
 * Git
 * GitHub
 * CI/CD
+* Terraform (Basics)
 
 ### 🐧 Operating Systems
 
